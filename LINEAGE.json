@@ -144,5 +144,18 @@
   "statement": "the failure signature does not identify the failure mechanism, and the completion hypothesis space has almost no procedure-level leverage, so no meta-policy can beat the best fixed procedure. Z5 probe success is 0.062 for all 16 procedures; GF2 spans 0.260-0.469 but its signature is shared with Z5/LAT5.",
   "evidence": "G0a v1 -0.0031 (8 procs), G0a v2 +0.0069 (16 procs), hindsight ceilings 0.216 vs 0.189 and 0.196 vs 0.189",
   "consequence": "object-level invention, failure-directed learning and inheritance can be tested; second-order meta-improvement cannot be established on this substrate today."
+ },
+ "ksr84": {
+  "completed": [
+   "KSR-81R record-level recomputation 14/14",
+   "KSR-84 diagnostic experiment 12 seeds x 5 arms + ORACLE 4"
+  ],
+  "key_findings": [
+   "HUMAN_DESIGNED_META 0.767 vs FULL 0.726 (p=1.4e-03) at 4.1x lower compute",
+   "RICH - COARSE = -0.007 (p=0.66); ORACLE ceiling 0.496",
+   "no_consistent_decomposition: 0/116 repaired"
+  ],
+  "verdict": "PARTIAL",
+  "breakthrough": "NOT ESTABLISHED"
  }
 }
