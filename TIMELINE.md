@@ -14,6 +14,7 @@
 | KSR-82 | exact-closure design | G0a FAIL -0.003; confirmatory blocked |
 | KSR-83 | 16x10 confirmatory | invention + inheritance PASS; meta/efficiency/compounding FAIL |
 | KSR-84R | KSR-81R engine replay, 8 seeds x 16 arms | 15/16 arms bit-identical; SHUFFLED arm hash-seed dependent |
+| KSR-87 | operator arity boundary | 0/31 residual tasks 2-ary; 31/31 3-ary; admission needs ~98% coverage |
 | KSR-86 | scaled synthesis, three pre-registered bars | repair 17.4% (bar 50%), held-out +0.024 (Holm .059), human not beaten; all bars missed |
 | KSR-85 | synthesized decomposition operator | zero-class repair 13.3% vs 0.0% (Holm 7e-4); held-out +0.014 n.s. |
 | KSR-84 | KSR-81R reproduction + diagnostic observability | 14/14 reproduce; human policy beats FULL at 4.1x lower cost; rich observation NULL; action space is the bottleneck |

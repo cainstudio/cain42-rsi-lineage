@@ -169,5 +169,15 @@
   },
   "verdict": "all three bars missed",
   "interpretation": "residual failures need a missing operator, not a bigger search"
+ },
+ "ksr87": {
+  "question": "are the residual failures higher-arity, and can an order-k operator be learned?",
+  "answers": {
+   "2ary_expressible": "0/31",
+   "3ary_expressible": "31/31",
+   "admitted_at_40_probes": "0/12",
+   "coverage_needed": "~0.98"
+  },
+  "verdict": "boundary found: expressible but not learnable without near-total coverage"
  }
 }
