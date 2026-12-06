@@ -179,5 +179,10 @@
    "coverage_needed": "~0.98"
   },
   "verdict": "boundary found: expressible but not learnable without near-total coverage"
+ },
+ "ksr90": {
+  "question": "recover one shared operator jointly",
+  "result": "1/8 tasks; oracle checks 0/8 for h(P,projection) and 0/8 for h(P,affine)",
+  "correction": "depth1_terms includes earlier hidden ops, so both arguments are degree-2; true structure h(U,V)"
  }
 }
