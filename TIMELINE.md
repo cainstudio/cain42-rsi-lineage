@@ -13,6 +13,7 @@
 | KSR-81 | 40x12x13 confirmatory | P1 +0.256; meta headroom 0.000 -> INVALID_NO_HEADROOM |
 | KSR-82 | exact-closure design | G0a FAIL -0.003; confirmatory blocked |
 | KSR-83 | 16x10 confirmatory | invention + inheritance PASS; meta/efficiency/compounding FAIL |
+| KSR-84R | KSR-81R engine replay, 8 seeds x 16 arms | 15/16 arms bit-identical; SHUFFLED arm hash-seed dependent |
 | KSR-84 | KSR-81R reproduction + diagnostic observability | 14/14 reproduce; human policy beats FULL at 4.1x lower cost; rich observation NULL; action space is the bottleneck |
 
 Machine-readable: `LINEAGE.json`.
