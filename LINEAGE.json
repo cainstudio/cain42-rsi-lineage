@@ -157,5 +157,17 @@
   ],
   "verdict": "PARTIAL",
   "breakthrough": "NOT ESTABLISHED"
+ },
+ "ksr86": {
+  "question": "does scaling repair to >=50% move capability and beat the human rule?",
+  "answers": {
+   "repair": 0.174,
+   "bar": 0.5,
+   "held_vs_no_synth": 0.024,
+   "holm": 0.0585,
+   "vs_human": -0.005
+  },
+  "verdict": "all three bars missed",
+  "interpretation": "residual failures need a missing operator, not a bigger search"
  }
 }
